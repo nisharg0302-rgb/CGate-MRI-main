@@ -34,8 +34,8 @@ Detailed metrics and visualizations are available in [`runs/README_RESULTS.txt`]
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/krishpatel1220/CGate-MRI.git
-cd CGate-MRI
+git clone https://github.com/nisharg0302-rgb/CGate-MRI-main.git
+cd CGate-MRI-main
 ```
 
 **2. Create a virtual environment**
@@ -89,6 +89,6 @@ See [`START_HERE.md`](START_HERE.md) for additional setup instructions and requi
 
 ## Author
 
-**Krish Patel**
+**nisharg0302-rgb**
 
-[GitHub Profile](https://github.com/krishpatel1220)
+[GitHub Profile](https://github.com/nisharg0302-rgb)
